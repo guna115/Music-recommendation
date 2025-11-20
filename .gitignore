@@ -1,0 +1,12 @@
+# Ignore Virtual Environment
+venv/
+.venv/
+.idea/
+
+# Ignore Large Data Files (Users should download these separately)
+data/
+*.csv
+
+# Ignore Compiled Python files
+__pycache__/
+*.pyc
